@@ -67,6 +67,9 @@ ninja.data = [{
           section: "News",},{id: "news-excited-to-share-hyra-hunyuan-research-agent-an-autonomous-research-agent-i-lead-at-tencent-hunyuan-hyra-sets-new-state-of-the-art-results-on-ai4ai-ai4science-mathematics-engineering-and-creative-design-see-results-as-one-highlight-hyra-helped-settle-an-open-problem-on-the-optimal-exponent-relating-sumsets-and-difference-sets-in-additive-combinatorics-see-the-announcement",
           title: 'Excited to share Hyra (Hunyuan Research Agent), an autonomous research agent I lead...',
           description: "",
+          section: "News",},{id: "news-i-received-the-2026-bytedance-scholarship-24-researchers-selected-worldwide",
+          title: 'I received the 2026 ByteDance Scholarship (24 researchers selected worldwide).',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
